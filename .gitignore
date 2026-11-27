@@ -1,0 +1,22 @@
+# Python & virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / TypeScript
+frontend/node_modules/
+*.tsbuildinfo
+
+# Local runtime state, device dumps, & credentials
+out/
+scratch/
+webui/audit.log
+webui/routers.json
+fetch.log
+.env
+.env.*
+!.env.example
+.claude/
+.DS_Store

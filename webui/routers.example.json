@@ -1,0 +1,17 @@
+{
+  "default": "rtr-1",
+  "routers": [
+    {
+      "id": "rtr-1",
+      "name": "CORE-ATN-1",
+      "host": "192.0.2.1",
+      "port": 830,
+      "cli_port": 22,
+      "user": "netconf",
+      "key": "~/.ssh/id_rsa_netconf",
+      "password": "",
+      "legacy_rsa": true,
+      "hostkey_verify": true
+    }
+  ]
+}
