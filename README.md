@@ -4,6 +4,27 @@ Enterprise web console for monitoring and managing **Huawei VRP8 / NetEngine / A
 
 ---
 
+## Screenshots
+
+> Sample captures using sanitized demo inventory (`CORE-ATN-1`, RFC 5737 / RFC 3849 documentation prefixes).
+
+### Overview Dashboard
+![Overview Dashboard](docs/screenshots/overview.png)
+
+### Interfaces & Bulk Operations
+![Interfaces and Bulk Operations](docs/screenshots/interfaces.png)
+
+### BGP Sessions & Policy Filters
+![BGP Sessions](docs/screenshots/bgp.png)
+
+### CLI Diagnostics (`BGP Routing Table`)
+![CLI Diagnostics](docs/screenshots/diagnostics.png)
+
+### Routing Table (Dark Mode)
+![Routing Table Dark Mode](docs/screenshots/routing-dark.png)
+
+---
+
 ## Features
 
 - **Multi-Router Inventory**: Switch between routers dynamically from the top bar, add/edit/delete devices, test NETCONF & SSH connectivity, and isolate pending commits per device (`webui/routers.json`).
